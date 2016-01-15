@@ -1,1 +1,1 @@
-Welcome to the ImagingSIMS wiki!
+Welcome to ImagingSIMS, an open source application for analyzing and visualizing secondary ion mass spectrometry (SIMS) data sets.
