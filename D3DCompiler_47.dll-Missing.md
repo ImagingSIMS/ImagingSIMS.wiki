@@ -1,4 +1,4 @@
-If you are trying to create a 3D rendering in ImagingSIMS, the version of SharpDX (the library used to implement 3D capabilities) used requires DirectX 11.1 to be installed. Windows 8, 8.1, and 10 all ship with this installed. However, if you are running Windows 7 or earlier, you may need to manually install d3dcompiler_47.dll. The file is located in the installation folder of ImagingSIMS, which can from ImagingSIMS in the application menu and clicking "Open Installation Folder"
+If you are trying to create a 3D rendering in ImagingSIMS, the version of SharpDX (the library used to implement 3D capabilities) used requires DirectX 11.1 to be installed. Windows 8, 8.1, and 10 all ship with this installed. However, if you are running Windows 7 or earlier, you may need to manually install d3dcompiler_47.dll. The file is located in the installation folder of ImagingSIMS, which can be opened from ImagingSIMS in the application menu and clicking "Open Installation Folder"
 
 On 32-bit versions of Windows
 * Copy [InstallationFolder]\Redist\x86\d3dcompiler_47.dll to C:\Windows\system\
